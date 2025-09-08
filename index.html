@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body class="bg-[#EBEBEB]">
+
+    <div class="text-center mt-10">
+        <div class="mb-4">
+            <input type="text" name="city" id="city" placeholder="Enter the city Name"
+                class="px-6 py-3 outline-none rounded-xl bg-purple-200 lg:w-120">
+            <button id="sumbit" type="submit"
+                class="px-6 py-3 bg-[#0BA6DF] text-white rounded-xl ml-4 font-semibold cursor-pointer">Search</button>
+        </div>
+
+        <!-- To dispaly the data when server return the code 404 -->
+
+        <div id="error-card" class="bg-gray-200 px-8 py-4 rounded-lg m-auto hidden w-140 h-[60vh]">
+            <h1 class="text-red-700 font-bold text-2xl">Location doesn't exist in our database</h1>
+            <img src="404.png" alt="" class="h-full m-auto">
+        </div>
+
+        <!-- to show the weather details when code is 200 -->
+        <div class="flex flex-col items-center mt-10" id="main-card">
+            <div class="lg:flex gap-10 items-center">
+                <div>
+                    <img src="sun.png" alt="" class="h-50  w-img">
+                </div>
+                <div>
+                    <h2 id="cityName" class="text-4xl font-bold mb-2 text-[#EF7722]">New Delhi</h2>
+                    <h1 id="temp" class="text-2xl font-semibold"> 30.96 &deg;C</h1>
+                    <p id="feellike">feels like +34.48 &deg;C </p>
+                    <p id="desc">clouds</p>
+                </div>
+            </div>
+
+            <div class="flex lg:flex-row flex-col  gap-8 lg:mt-10 mt-4 text-xl font-semibold">
+                <div class=" px-10 py-4 rounded-lg bg-[#FAA533]">
+                    <h2 id="humidity">64%</h2>
+                    <h2>Humidity</h2>
+                </div>
+                <div class=" px-10 py-4 rounded-lg bg-[#FAA533]">
+                    <h2 id="windSpeed">3.51</h2>
+                    <h2>Wind speed</h2>
+                </div>
+                <div class=" px-10 py-4 rounded-lg bg-[#FAA533]">
+                    <h2 id="feellike">+34.48 &deg;C</h2>
+                    <h2>Feels like</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
