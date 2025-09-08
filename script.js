@@ -6,6 +6,7 @@ let inpBox = document.querySelector("input");
 let searchBtn = document.querySelector("#sumbit");
 let temp = document.querySelector("#temp")
 let feelLike = document.querySelector("#feellike");
+const feelslike = document.querySelector("#feelslike")
 let windSpeed = document.querySelector("#windSpeed")
 let humidity = document.querySelector("#humidity")
 let cityN = document.querySelector("#cityName");
@@ -33,7 +34,8 @@ let getWeather = async () => {
         errorCard.style.display = "none";
         mainCard.style.display = "flex";
         temp.innerText = `${result.main.temp}°C`;
-        feelLike.innerText = `feels like +${result.main.feels_like}°C`
+        feelLike.innerText = `feels like + ${result.main.feels_like}°C`
+        feelslike.innerText =`+ ${result.main.feels_like}`
         windSpeed.innerText = `${result.wind.speed} `
         humidity.innerText = `${result.main.humidity}%`
         cityN.innerText = `${result.name}`;
