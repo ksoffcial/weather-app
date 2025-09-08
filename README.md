@@ -11,4 +11,4 @@ This is a real time weather app which is created by **HTML, Tailwind CSS, and Ja
 ## 🛠️ Tech Stack
 - **HTML5** – Structure  
 - **Tailwind CSS** – Styling  
-- **JavaScript (Vanilla JS)** – Logic and interactivity
+- **JavaScript** – Logic and interactivity
